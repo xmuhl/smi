@@ -2,9 +2,9 @@
   "schemaVersion": "1.1",
   "tradeDate": "2026-12-04",
   "generatedAt": "2026-12-04T16:47:10+08:00",
-  "updatedAt": "2026-12-05T02:07:59+08:00",
-  "revision": 2,
-  "overallStatus": "PARTIAL_ERROR",
+  "updatedAt": "2026-12-07T10:17:10+08:00",
+  "revision": 3,
+  "overallStatus": "PARTIAL",
   "generationReason": "T1_RECONCILE",
   "market": "CN_A",
   "timezone": "Asia/Shanghai",
@@ -35981,22 +35981,36 @@
       "errors": []
     },
     "margin": {
-      "status": "ERROR",
-      "dataDate": null,
+      "status": "FINAL",
+      "dataDate": "2026-12-04",
       "source": [
         "SSE",
         "SZSE"
       ],
       "unit": "亿元",
-      "errors": [
-        "Length mismatch: Expected axis has 0 elements, new values have 13 elements"
-      ],
+      "errors": [],
       "warnings": [],
-      "latestPublishedReference": {
-        "dataDate": "2026-12-03",
-        "financingBalance": 21999.64,
-        "securitiesLendingBalance": 306.14,
-        "marginBalance": 22305.78
+      "financingBalance": 21853.17,
+      "securitiesLendingBalance": 303.12,
+      "marginBalance": 22156.29,
+      "marginBalanceChange": -149.49,
+      "financingBuyAmount": 1960.37,
+      "financingNetBuyAmount": {
+        "value": -139.87,
+        "quality": "DERIVED"
+      },
+      "securitiesLendingNetSellVolume": {
+        "value": 0.6247,
+        "unit": "亿股/亿份",
+        "quality": "DERIVED"
+      },
+      "marginTradeAmount": {
+        "value": null,
+        "quality": "UNAVAILABLE"
+      },
+      "marginTradeSharePct": {
+        "value": null,
+        "quality": "UNAVAILABLE"
       }
     },
     "tracks": {
@@ -36282,11 +36296,11 @@
       "indexAndTurnover": "上证指数收跌 -1.24%；沪深300表现强于创业板。",
       "sentiment": "上涨 460 家、下跌 5095 家，非ST涨停 37 家，下跌家数占优。",
       "fundFlow": "行业主力净流入居前：白酒、银行、黑色家电；行业主力净流出居前：通信设备、半导体、化学制品。",
-      "margin": "两融模块暂未取得完整有效数据，本项不作判断。",
+      "margin": "两融总余额 22156.29 亿元，较前一交易日减少 149.49 亿元。",
       "trackConclusion": "主赛道指标尚未形成足够数据覆盖，本项数据缺失，不作达标/规避判断。",
       "marketEnvironment": "沪深两市成交额 20249 亿元，前一交易日 16304 亿元，较前一交易日增加 3945 亿元（+24.20%），放量。",
       "northbound": "北向旧式日度净流入不再按原口径连续展示；当前展示最近一期 HKEX 季度持仓（2026-09-30）。",
-      "riskWarning": "获取失败：margin。 部分数据：tracks。 本数据仅供参考，不构成投资建议，股市有风险，投资需谨慎。"
+      "riskWarning": "部分数据：tracks。 本数据仅供参考，不构成投资建议，股市有风险，投资需谨慎。"
     }
   },
   "validation": {
