@@ -1,10 +1,10 @@
 {
   "schemaVersion": "1.2",
-  "latestCapturedDate": "2026-12-10",
+  "latestCapturedDate": "2026-12-11",
   "latestCloseCompleteDate": "2026-08-20",
   "latestFinalDate": "2026-07-17",
-  "latestDate": "2026-12-10",
-  "updatedAt": "2026-12-11T10:17:13+08:00",
+  "latestDate": "2026-12-11",
+  "updatedAt": "2026-12-11T16:49:00+08:00",
   "availableDates": [
     "2026-07-17",
     "2026-07-20",
@@ -104,6 +104,7 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
   ]
 }
