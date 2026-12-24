@@ -1,11 +1,11 @@
 {
   "schemaVersion": "1.1",
-  "tradeDate": "2026-12-23",
-  "generatedAt": "2026-12-23T16:23:06+08:00",
-  "updatedAt": "2026-12-24T10:17:09+08:00",
-  "revision": 3,
-  "overallStatus": "PARTIAL",
-  "generationReason": "T1_RECONCILE",
+  "tradeDate": "2026-12-24",
+  "generatedAt": "2026-12-24T16:47:16+08:00",
+  "updatedAt": "2026-12-24T16:49:22+08:00",
+  "revision": 1,
+  "overallStatus": "PARTIAL_PENDING",
+  "generationReason": "CLOSE_SNAPSHOT",
   "market": "CN_A",
   "timezone": "Asia/Shanghai",
   "meta": {
@@ -17,7 +17,7 @@
   "modules": {
     "marketIndex": {
       "status": "FINAL",
-      "dataDate": "2026-12-23",
+      "dataDate": "2026-12-24",
       "source": [
         "EASTMONEY",
         "EASTMONEY_DELAY",
@@ -29,113 +29,136 @@
         {
           "code": "000001",
           "name": "上证指数",
-          "close": 3578.63,
-          "previousClose": 3603.06,
-          "changePct": -0.68,
-          "source": "EASTMONEY"
+          "close": 3583.72,
+          "previousClose": 3578.63,
+          "changePct": 0.14,
+          "source": "TENCENT",
+          "sourceWarnings": [
+            "eastmoney: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+            "eastmoney_delay: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+          ]
         },
         {
           "code": "399001",
           "name": "深证成指",
-          "close": 10437.29,
-          "previousClose": 10621.37,
-          "changePct": -1.73,
-          "source": "EASTMONEY"
+          "close": 10478.06,
+          "previousClose": 10437.29,
+          "changePct": 0.39,
+          "source": "TENCENT",
+          "sourceWarnings": [
+            "eastmoney: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+            "eastmoney_delay: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+          ]
         },
         {
           "code": "399006",
           "name": "创业板指",
-          "close": 2227.33,
-          "previousClose": 2284.84,
-          "changePct": -2.52,
-          "source": "EASTMONEY"
+          "close": 2238.04,
+          "previousClose": 2227.33,
+          "changePct": 0.48,
+          "source": "TENCENT",
+          "sourceWarnings": [
+            "eastmoney: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+            "eastmoney_delay: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+          ]
         },
         {
           "code": "000688",
           "name": "科创50",
-          "close": 1246.21,
-          "previousClose": 1280.35,
-          "changePct": -2.67,
-          "source": "EASTMONEY"
+          "close": 1263.06,
+          "previousClose": 1246.21,
+          "changePct": 1.35,
+          "source": "TENCENT",
+          "sourceWarnings": [
+            "eastmoney: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+            "eastmoney_delay: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+          ]
         },
         {
           "code": "000300",
           "name": "沪深300",
-          "close": 3929.45,
-          "previousClose": 3956.55,
-          "changePct": -0.68,
-          "source": "EASTMONEY"
+          "close": 3929.5,
+          "previousClose": 3929.45,
+          "changePct": 0.0,
+          "source": "TENCENT",
+          "sourceWarnings": [
+            "eastmoney: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+            "eastmoney_delay: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+          ]
         },
         {
           "code": "899050",
           "name": "北证50",
-          "close": 781.82,
-          "previousClose": 804.67,
-          "changePct": -2.84,
-          "source": "EASTMONEY"
+          "close": 796.15,
+          "previousClose": 781.82,
+          "changePct": 1.83,
+          "source": "TENCENT",
+          "sourceWarnings": [
+            "eastmoney: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+            "eastmoney_delay: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+          ]
         },
         {
           "code": "399311",
           "name": "国证1000",
-          "close": 4163.25,
-          "previousClose": 4208.78,
-          "changePct": -1.08,
+          "close": 4170.91,
+          "previousClose": 4163.25,
+          "changePct": 0.18,
           "source": "TENCENT",
           "sourceWarnings": [
-            "cni: no data for target date 2026-12-23"
+            "cni: no data for target date 2026-12-24"
           ]
         },
         {
           "code": "399303",
           "name": "国证2000",
-          "close": 7999.27,
-          "previousClose": 8182.88,
-          "changePct": -2.24,
+          "close": 8092.31,
+          "previousClose": 7999.27,
+          "changePct": 1.16,
           "source": "TENCENT",
           "sourceWarnings": [
-            "cni: no data for target date 2026-12-23"
+            "cni: no data for target date 2026-12-24"
           ]
         }
       ]
     },
     "turnover": {
       "status": "FINAL",
-      "dataDate": "2026-12-23",
+      "dataDate": "2026-12-24",
       "source": [
-        "SINA"
+        "EXCHANGE"
       ],
       "unit": "亿元",
       "method": "SH_SZ_A_NO_B_NO_BJ_V1",
-      "turnoverToday": 13104.7,
-      "turnoverPrevious": 14356.99,
-      "turnoverDelta": -1252.29,
-      "turnoverChangePct": -8.72,
+      "turnoverToday": 12000.87,
+      "turnoverPrevious": 13104.7,
+      "turnoverDelta": -1103.83,
+      "turnoverChangePct": -8.42,
       "volumeState": "CONTRACTION",
       "previousMethod": "SH_SZ_A_NO_B_NO_BJ_V1",
       "comparisonStatus": "COMPARABLE",
       "sourceWarnings": [
-        "eastmoney: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-        "exchange: SZSE category row count invalid: 主板A股=0"
+        "eastmoney: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
       ]
     },
     "sentiment": {
       "status": "FINAL",
-      "dataDate": "2026-12-23",
+      "dataDate": "2026-12-24",
       "source": [
         "EASTMONEY",
         "SINA"
       ],
-      "riseCount": 717,
-      "fallCount": 4814,
-      "flatCount": 52,
+      "riseCount": 2943,
+      "fallCount": 2382,
+      "flatCount": 258,
       "suspendedCount": 0,
-      "nonStLimitUpCount": 32,
+      "nonStLimitUpCount": 62,
       "stLimitUpCount": 0,
-      "nonStLimitDownCount": 24,
+      "nonStLimitDownCount": 14,
       "stLimitDownCount": 0,
-      "brokenLimitCount": 18,
-      "limitSealRatePct": 64.0,
-      "maxLimitUpStreak": "5连板",
+      "brokenLimitCount": 23,
+      "limitSealRatePct": 72.94,
+      "maxLimitUpStreak": "3连板",
       "errors": [],
       "spotSource": "SINA",
       "sourceWarnings": [
@@ -144,7 +167,7 @@
     },
     "sectorPerformance": {
       "status": "FINAL",
-      "dataDate": "2026-12-23",
+      "dataDate": "2026-12-24",
       "source": [
         "EASTMONEY",
         "THS"
@@ -153,189 +176,189 @@
       "industryTop5": [
         {
           "code": "",
-          "name": "银行",
-          "changePct": 1.18,
+          "name": "自动化设备",
+          "changePct": 3.0,
           "turnoverRate": null,
-          "riseCount": 40,
-          "fallCount": 0,
-          "leader": "长沙银行"
+          "riseCount": 83,
+          "fallCount": 18,
+          "leader": "绿的谐波"
         },
         {
           "code": "",
-          "name": "保险",
-          "changePct": 1.12,
+          "name": "汽车零部件",
+          "changePct": 2.68,
           "turnoverRate": null,
-          "riseCount": 5,
-          "fallCount": 0,
-          "leader": "中国人保"
+          "riseCount": 236,
+          "fallCount": 32,
+          "leader": "舜宇精工"
         },
         {
           "code": "",
-          "name": "港口航运",
-          "changePct": 0.05,
+          "name": "医疗服务",
+          "changePct": 2.37,
           "turnoverRate": null,
-          "riseCount": 18,
-          "fallCount": 17,
-          "leader": "宁波港"
-        },
-        {
-          "code": "",
-          "name": "公路铁路运输",
-          "changePct": -0.02,
-          "turnoverRate": null,
-          "riseCount": 20,
+          "riseCount": 45,
           "fallCount": 10,
-          "leader": "皖通高速"
+          "leader": "南模生物"
         },
         {
           "code": "",
-          "name": "油气开采及服务",
-          "changePct": -0.2,
+          "name": "通用设备",
+          "changePct": 2.35,
           "turnoverRate": null,
-          "riseCount": 9,
-          "fallCount": 10,
-          "leader": "海油工程"
+          "riseCount": 193,
+          "fallCount": 56,
+          "leader": "翔楼新材"
+        },
+        {
+          "code": "",
+          "name": "软件开发",
+          "changePct": 2.09,
+          "turnoverRate": null,
+          "riseCount": 118,
+          "fallCount": 20,
+          "leader": "思特奇"
         }
       ],
       "industryBottom5": [
         {
           "code": "",
-          "name": "元件",
-          "changePct": -4.22,
+          "name": "油气开采及服务",
+          "changePct": -1.84,
+          "turnoverRate": null,
+          "riseCount": 1,
+          "fallCount": 17,
+          "leader": "新天然气"
+        },
+        {
+          "code": "",
+          "name": "旅游及酒店",
+          "changePct": -1.75,
+          "turnoverRate": null,
+          "riseCount": 4,
+          "fallCount": 30,
+          "leader": "峨眉山A"
+        },
+        {
+          "code": "",
+          "name": "白酒",
+          "changePct": -1.74,
           "turnoverRate": null,
           "riseCount": 0,
-          "fallCount": 63,
-          "leader": "ST惠伦"
+          "fallCount": 19,
+          "leader": "洋河股份"
         },
         {
           "code": "",
-          "name": "教育",
-          "changePct": -4.06,
+          "name": "厨卫电器",
+          "changePct": -1.68,
           "turnoverRate": null,
-          "riseCount": 2,
-          "fallCount": 13,
-          "leader": "学大教育"
+          "riseCount": 4,
+          "fallCount": 5,
+          "leader": "万和电气"
         },
         {
           "code": "",
-          "name": "通信设备",
-          "changePct": -3.77,
+          "name": "饮料制造",
+          "changePct": -1.42,
           "turnoverRate": null,
-          "riseCount": 7,
-          "fallCount": 86,
-          "leader": "*ST春兴"
-        },
-        {
-          "code": "",
-          "name": "消费电子",
-          "changePct": -3.69,
-          "turnoverRate": null,
-          "riseCount": 5,
-          "fallCount": 91,
-          "leader": "ST联光"
-        },
-        {
-          "code": "",
-          "name": "半导体",
-          "changePct": -3.54,
-          "turnoverRate": null,
-          "riseCount": 10,
-          "fallCount": 180,
-          "leader": "华亚智能"
+          "riseCount": 3,
+          "fallCount": 41,
+          "leader": "泉阳泉"
         }
       ],
       "conceptTop5": [
         {
           "code": "",
-          "name": "证金持股",
-          "changePct": 0.64,
+          "name": "减速器",
+          "changePct": 4.91,
           "turnoverRate": null,
           "riseCount": null,
           "fallCount": null,
-          "leader": "中海油服"
+          "leader": "恒工精密"
         },
         {
           "code": "",
-          "name": "中韩自贸区",
-          "changePct": 0.27,
+          "name": "电子身份证",
+          "changePct": 3.61,
           "turnoverRate": null,
           "riseCount": null,
           "fallCount": null,
-          "leader": "好当家"
+          "leader": "思特奇"
         },
         {
           "code": "",
-          "name": "高股息精选",
-          "changePct": 0.09,
+          "name": "人形机器人",
+          "changePct": 3.3,
           "turnoverRate": null,
           "riseCount": null,
           "fallCount": null,
-          "leader": "东鹏控股"
+          "leader": "翔楼新材"
         },
         {
           "code": "",
-          "name": "可燃冰",
-          "changePct": 0.05,
+          "name": "工业母机",
+          "changePct": 3.04,
           "turnoverRate": null,
           "riseCount": null,
           "fallCount": null,
-          "leader": "新锦动力"
+          "leader": "恒工精密"
         },
         {
           "code": "",
-          "name": "同花顺中特估100",
-          "changePct": -0.13,
+          "name": "MLOps概念",
+          "changePct": 2.9,
           "turnoverRate": null,
           "riseCount": null,
           "fallCount": null,
-          "leader": "宁波港"
+          "leader": "宇信科技"
         }
       ],
       "conceptBottom5": [
         {
           "code": "",
-          "name": "铜缆高速连接",
-          "changePct": -4.48,
+          "name": "赛马概念",
+          "changePct": -3.12,
           "turnoverRate": null,
           "riseCount": null,
           "fallCount": null,
-          "leader": "创益通"
+          "leader": "中体产业"
         },
         {
           "code": "",
-          "name": "F5G概念",
-          "changePct": -4.42,
+          "name": "海南自贸区",
+          "changePct": -2.42,
           "turnoverRate": null,
           "riseCount": null,
           "fallCount": null,
-          "leader": "上港集团"
+          "leader": "金盘科技"
         },
         {
           "code": "",
-          "name": "MR(混合现实)",
-          "changePct": -4.27,
+          "name": "ST板块",
+          "changePct": -1.85,
           "turnoverRate": null,
           "riseCount": null,
           "fallCount": null,
-          "leader": "海信视像"
+          "leader": "*ST开元"
         },
         {
           "code": "",
-          "name": "富士康概念",
-          "changePct": -4.25,
+          "name": "乳业",
+          "changePct": -1.82,
           "turnoverRate": null,
           "riseCount": null,
           "fallCount": null,
-          "leader": "优邦科技"
+          "leader": "ST麦趣"
         },
         {
           "code": "",
-          "name": "共封装光学(CPO)",
-          "changePct": -4.25,
+          "name": "PVDF概念",
+          "changePct": -1.79,
           "turnoverRate": null,
           "riseCount": null,
           "fallCount": null,
-          "leader": "菲沃泰"
+          "leader": "衢州东峰"
         }
       ],
       "errors": [],
@@ -345,7 +368,7 @@
     },
     "fundFlow": {
       "status": "FINAL",
-      "dataDate": "2026-12-23",
+      "dataDate": "2026-12-24",
       "source": [
         "EASTMONEY",
         "THS"
@@ -355,313 +378,313 @@
       "industryInflowTop10": [
         {
           "code": "",
-          "name": "银行",
-          "netInflowYi": 48.45
+          "name": "自动化设备",
+          "netInflowYi": 37.17
         },
         {
           "code": "",
-          "name": "保险",
-          "netInflowYi": 12.27
+          "name": "通用设备",
+          "netInflowYi": 26.19
+        },
+        {
+          "code": "",
+          "name": "汽车零部件",
+          "netInflowYi": 20.29
+        },
+        {
+          "code": "",
+          "name": "消费电子",
+          "netInflowYi": 19.37
+        },
+        {
+          "code": "",
+          "name": "软件开发",
+          "netInflowYi": 18.97
+        },
+        {
+          "code": "",
+          "name": "半导体",
+          "netInflowYi": 9.48
         },
         {
           "code": "",
           "name": "贵金属",
-          "netInflowYi": 4.16
+          "netInflowYi": 8.3
         },
         {
           "code": "",
-          "name": "白酒",
-          "netInflowYi": 3.64
-        },
-        {
-          "code": "",
-          "name": "电子化学品",
-          "netInflowYi": 3.28
+          "name": "塑料制品",
+          "netInflowYi": 8.06
         },
         {
           "code": "",
           "name": "白色家电",
-          "netInflowYi": 3.01
+          "netInflowYi": 7.52
         },
         {
           "code": "",
-          "name": "工程机械",
-          "netInflowYi": 2.94
-        },
-        {
-          "code": "",
-          "name": "养殖业",
-          "netInflowYi": 2.59
-        },
-        {
-          "code": "",
-          "name": "港口航运",
-          "netInflowYi": 2.26
-        },
-        {
-          "code": "",
-          "name": "石油加工贸易",
-          "netInflowYi": 2.17
+          "name": "专用设备",
+          "netInflowYi": 6.49
         }
       ],
       "industryOutflowTop10": [
         {
           "code": "",
           "name": "通信设备",
-          "netInflowYi": -73.79
+          "netInflowYi": -18.4
         },
         {
           "code": "",
-          "name": "半导体",
-          "netInflowYi": -64.13
+          "name": "小家电",
+          "netInflowYi": -14.61
         },
         {
           "code": "",
-          "name": "元件",
-          "netInflowYi": -52.28
+          "name": "银行",
+          "netInflowYi": -13.73
         },
         {
           "code": "",
-          "name": "软件开发",
-          "netInflowYi": -32.96
+          "name": "小金属",
+          "netInflowYi": -9.53
         },
         {
           "code": "",
-          "name": "汽车零部件",
-          "netInflowYi": -31.38
+          "name": "光伏设备",
+          "netInflowYi": -8.33
         },
         {
           "code": "",
-          "name": "通用设备",
-          "netInflowYi": -27.33
+          "name": "电网设备",
+          "netInflowYi": -7.55
         },
         {
           "code": "",
-          "name": "IT服务",
-          "netInflowYi": -24.46
+          "name": "零售",
+          "netInflowYi": -6.73
         },
         {
           "code": "",
-          "name": "消费电子",
-          "netInflowYi": -20.57
+          "name": "房地产",
+          "netInflowYi": -5.76
         },
         {
           "code": "",
-          "name": "电力",
-          "netInflowYi": -19.13
+          "name": "白酒",
+          "netInflowYi": -5.68
         },
         {
           "code": "",
-          "name": "自动化设备",
-          "netInflowYi": -17.85
+          "name": "军工装备",
+          "netInflowYi": -5.51
         }
       ],
       "conceptInflowTop10": [
         {
           "code": "",
-          "name": "高股息精选",
-          "netInflowYi": 80.16
+          "name": "人形机器人",
+          "netInflowYi": 137.87
         },
         {
           "code": "",
-          "name": "同花顺中特估100",
-          "netInflowYi": 46.82
+          "name": "机器人概念",
+          "netInflowYi": 136.79
         },
         {
           "code": "",
-          "name": "证金持股",
-          "netInflowYi": 41.72
+          "name": "新能源汽车",
+          "netInflowYi": 80.56
         },
         {
           "code": "",
-          "name": "跨境支付(CIPS)",
-          "netInflowYi": 28.96
+          "name": "比亚迪概念",
+          "netInflowYi": 73.57
         },
         {
           "code": "",
-          "name": "超级品牌",
-          "netInflowYi": 16.01
+          "name": "新型工业化",
+          "netInflowYi": 63.62
         },
         {
           "code": "",
-          "name": "同花顺漂亮100",
-          "netInflowYi": 11.29
+          "name": "小米概念",
+          "netInflowYi": 52.55
         },
         {
           "code": "",
-          "name": "净水概念",
-          "netInflowYi": 8.91
+          "name": "人工智能",
+          "netInflowYi": 46.46
         },
         {
           "code": "",
-          "name": "家庭医生",
-          "netInflowYi": 5.23
+          "name": "减速器",
+          "netInflowYi": 44.62
         },
         {
           "code": "",
-          "name": "互联网保险",
-          "netInflowYi": 5.19
+          "name": "AI智能体",
+          "netInflowYi": 43.7
         },
         {
           "code": "",
-          "name": "金属锌",
-          "netInflowYi": 3.48
+          "name": "专精特新",
+          "netInflowYi": 43.14
         }
       ],
       "conceptOutflowTop10": [
         {
           "code": "",
-          "name": "融资融券",
-          "netInflowYi": -495.84
+          "name": "国企改革",
+          "netInflowYi": -90.05
         },
         {
           "code": "",
-          "name": "深股通",
-          "netInflowYi": -315.16
+          "name": "绿色电力",
+          "netInflowYi": -47.02
         },
         {
           "code": "",
-          "name": "芯片概念",
-          "netInflowYi": -264.57
+          "name": "西部大开发",
+          "netInflowYi": -36.93
         },
         {
           "code": "",
-          "name": "华为概念",
-          "netInflowYi": -235.18
+          "name": "央企国企改革",
+          "netInflowYi": -28.89
         },
         {
           "code": "",
-          "name": "机器人概念",
-          "netInflowYi": -231.11
+          "name": "高股息精选",
+          "netInflowYi": -26.88
         },
         {
           "code": "",
-          "name": "5G",
-          "netInflowYi": -197.63
+          "name": "乡村振兴",
+          "netInflowYi": -23.49
         },
         {
           "code": "",
-          "name": "数据中心(AIDC)",
-          "netInflowYi": -197.02
+          "name": "2026中报预增",
+          "netInflowYi": -20.94
         },
         {
           "code": "",
-          "name": "沪股通",
-          "netInflowYi": -193.53
+          "name": "风电",
+          "netInflowYi": -20.19
         },
         {
           "code": "",
-          "name": "新能源汽车",
-          "netInflowYi": -185.96
+          "name": "物业管理",
+          "netInflowYi": -18.48
         },
         {
           "code": "",
-          "name": "共封装光学(CPO)",
-          "netInflowYi": -169.37
+          "name": "同花顺中特估100",
+          "netInflowYi": -17.29
         }
       ],
       "stockInflowTop10": [
         {
-          "code": "600036",
-          "name": "招商银行",
-          "netInflowYi": 10.46
+          "code": "688017",
+          "name": "绿的谐波",
+          "netInflowYi": 8.67
         },
         {
-          "code": "601398",
-          "name": "工商银行",
-          "netInflowYi": 9.15
+          "code": "002050",
+          "name": "三花智控",
+          "netInflowYi": 7.92
         },
         {
-          "code": "601318",
-          "name": "中国平安",
-          "netInflowYi": 8.75
+          "code": "300953",
+          "name": "震裕科技",
+          "netInflowYi": 7.43
         },
         {
-          "code": "002467",
-          "name": "二六三",
-          "netInflowYi": 6.44
+          "code": "688836",
+          "name": "宇树科技",
+          "netInflowYi": 6.5
         },
         {
-          "code": "300058",
-          "name": "蓝色光标",
-          "netInflowYi": 5.76
+          "code": "300124",
+          "name": "汇川技术",
+          "netInflowYi": 5.46
         },
         {
-          "code": "000001",
-          "name": "平安银行",
+          "code": "603360",
+          "name": "ST百傲",
           "netInflowYi": 5.43
         },
         {
-          "code": "601288",
-          "name": "农业银行",
-          "netInflowYi": 5.1
-        },
-        {
-          "code": "000333",
-          "name": "美的集团",
-          "netInflowYi": 4.58
-        },
-        {
-          "code": "600900",
-          "name": "长江电力",
-          "netInflowYi": 4.36
-        },
-        {
-          "code": "600519",
-          "name": "贵州茅台",
-          "netInflowYi": 4.31
-        }
-      ],
-      "stockOutflowTop10": [
-        {
-          "code": "300308",
-          "name": "中际旭创",
-          "netInflowYi": -16.75
-        },
-        {
-          "code": "002384",
-          "name": "东山精密",
-          "netInflowYi": -10.67
-        },
-        {
-          "code": "002463",
-          "name": "沪电股份",
-          "netInflowYi": -7.96
-        },
-        {
-          "code": "002197",
-          "name": "证通电子",
-          "netInflowYi": -6.81
-        },
-        {
-          "code": "000795",
-          "name": "英洛华",
-          "netInflowYi": -6.8
-        },
-        {
-          "code": "688825",
-          "name": "长鑫科技",
-          "netInflowYi": -6.75
-        },
-        {
-          "code": "002017",
-          "name": "东信和平",
-          "netInflowYi": -6.1
-        },
-        {
-          "code": "688498",
-          "name": "源杰科技",
-          "netInflowYi": -5.38
-        },
-        {
-          "code": "000066",
-          "name": "中国长城",
-          "netInflowYi": -4.9
+          "code": "300674",
+          "name": "宇信科技",
+          "netInflowYi": 5.13
         },
         {
           "code": "601360",
           "name": "三六零",
-          "netInflowYi": -4.09
+          "netInflowYi": 4.64
+        },
+        {
+          "code": "603667",
+          "name": "五洲新春",
+          "netInflowYi": 4.61
+        },
+        {
+          "code": "300433",
+          "name": "蓝思科技",
+          "netInflowYi": 4.29
+        }
+      ],
+      "stockOutflowTop10": [
+        {
+          "code": "002371",
+          "name": "北方华创",
+          "netInflowYi": -7.23
+        },
+        {
+          "code": "002242",
+          "name": "九阳股份",
+          "netInflowYi": -6.97
+        },
+        {
+          "code": "000158",
+          "name": "常山北明",
+          "netInflowYi": -6.34
+        },
+        {
+          "code": "301550",
+          "name": "斯菱智驱",
+          "netInflowYi": -3.88
+        },
+        {
+          "code": "600309",
+          "name": "万华化学",
+          "netInflowYi": -3.75
+        },
+        {
+          "code": "002384",
+          "name": "东山精密",
+          "netInflowYi": -3.71
+        },
+        {
+          "code": "688795",
+          "name": "摩尔线程",
+          "netInflowYi": -3.56
+        },
+        {
+          "code": "002708",
+          "name": "光洋股份",
+          "netInflowYi": -3.23
+        },
+        {
+          "code": "002472",
+          "name": "双环传动",
+          "netInflowYi": -2.96
+        },
+        {
+          "code": "300750",
+          "name": "宁德时代",
+          "netInflowYi": -2.92
         }
       ],
       "errors": [],
@@ -671,7 +694,7 @@
     },
     "northbound": {
       "status": "FINAL",
-      "dataDate": "2026-12-23",
+      "dataDate": "2026-12-24",
       "mode": "POST_20240819_OFFICIAL_REPLACEMENT",
       "sourceSystem": "HKEX",
       "source": [
@@ -35978,46 +36001,32 @@
       "errors": []
     },
     "margin": {
-      "status": "FINAL",
-      "dataDate": "2026-12-23",
+      "status": "PENDING",
+      "dataDate": null,
       "source": [
         "SSE",
         "SZSE"
       ],
       "unit": "亿元",
-      "errors": [],
+      "errors": [
+        "Length mismatch: Expected axis has 0 elements, new values have 13 elements"
+      ],
       "warnings": [],
-      "financingBalance": 21780.45,
-      "securitiesLendingBalance": 289.85,
-      "marginBalance": 22070.3,
-      "marginBalanceChange": -88.19,
-      "financingBuyAmount": 1231.66,
-      "financingNetBuyAmount": {
-        "value": -86.21,
-        "quality": "DERIVED"
-      },
-      "securitiesLendingNetSellVolume": {
-        "value": 0.6322,
-        "unit": "亿股/亿份",
-        "quality": "DERIVED"
-      },
-      "marginTradeAmount": {
-        "value": null,
-        "quality": "UNAVAILABLE"
-      },
-      "marginTradeSharePct": {
-        "value": null,
-        "quality": "UNAVAILABLE"
+      "latestPublishedReference": {
+        "dataDate": "2026-12-23",
+        "financingBalance": 21780.45,
+        "securitiesLendingBalance": 289.85,
+        "marginBalance": 22070.3
       }
     },
     "tracks": {
-      "status": "UNAVAILABLE",
-      "dataDate": "2026-12-23",
+      "status": "PARTIAL",
+      "dataDate": "2026-12-24",
       "configVersion": "3.5",
       "effectiveFrom": "2026-07-20",
       "effectiveTo": "2026-12-31",
       "sourceSystem": "SELF",
-      "coveragePct": 56.8,
+      "coveragePct": 75.8,
       "coverageTargetPct": 80.0,
       "coverageHardFloorPct": 65.0,
       "errors": [
@@ -36025,26 +36034,26 @@
       ],
       "items": [
         {
-          "date": "2026-12-23",
+          "date": "2026-12-24",
           "trackId": "semiconductor_ai",
           "trackName": "半导体/AI算力",
           "positioning": "科技成长",
           "selectionReason": "seed",
           "turnoverRank": 1,
-          "mainNetInflow": -67.76,
-          "continuousInflowDays": 0,
+          "mainNetInflow": 9.17,
+          "continuousInflowDays": 1,
           "maAlignment": "否",
-          "rps60": 12.5,
+          "rps60": 11.1,
           "excessReturn20d": null,
-          "limitUpCount": null,
-          "ladderCompleteness": null,
-          "redStockRatio": "5%",
+          "limitUpCount": 0,
+          "ladderCompleteness": "无连板",
+          "redStockRatio": "80%",
           "coreCatalyst": "AI算力需求景气、国产替代加速、先进制程与国产算力事件催化",
           "earningsRealization": "板块业绩兑现依赖景气延续，高估值下兑现不及预期风险大",
-          "score": 23.6,
-          "coveragePct": 63.5,
-          "decision": "数据不足",
-          "decisionCode": "INSUFFICIENT",
+          "score": 40.2,
+          "coveragePct": 82.4,
+          "decision": "一日游脉冲/回避",
+          "decisionCode": "PULSE_AVOID",
           "dimensionPass": {
             "capital": false,
             "trend": false,
@@ -36053,30 +36062,30 @@
           },
           "poolQualification": "QUALIFIED_TODAY",
           "rankScope": "INDUSTRY_LEG",
-          "dataReadiness": "INSUFFICIENT",
-          "historyDays": 169
+          "dataReadiness": "READY",
+          "historyDays": 170
         },
         {
-          "date": "2026-12-23",
+          "date": "2026-12-24",
           "trackId": "dyn_THS-通信设备",
           "trackName": "通信设备",
           "positioning": "",
-          "selectionReason": "dynamic:rank=2/90,inflow=-61.07",
+          "selectionReason": "dynamic:rank=2/91,inflow=-15.05",
           "turnoverRank": 2,
-          "mainNetInflow": -61.07,
+          "mainNetInflow": -15.05,
           "continuousInflowDays": 0,
           "maAlignment": "否",
-          "rps60": 62.5,
+          "rps60": 55.6,
           "excessReturn20d": null,
-          "limitUpCount": null,
-          "ladderCompleteness": null,
-          "redStockRatio": "8%",
+          "limitUpCount": 3,
+          "ladderCompleteness": "2连板",
+          "redStockRatio": "70%",
           "coreCatalyst": "",
           "earningsRealization": "",
-          "score": 32.9,
-          "coveragePct": 63.5,
-          "decision": "数据不足",
-          "decisionCode": "INSUFFICIENT",
+          "score": 56.7,
+          "coveragePct": 82.4,
+          "decision": "短线支线",
+          "decisionCode": "SHORT_LINE",
           "dimensionPass": {
             "capital": false,
             "trend": false,
@@ -36085,94 +36094,62 @@
           },
           "poolQualification": "QUALIFIED_TODAY",
           "rankScope": "INDUSTRY_UNIVERSE",
-          "dataReadiness": "INSUFFICIENT",
+          "dataReadiness": "READY",
           "historyDays": 153
         },
         {
-          "date": "2026-12-23",
-          "trackId": "dyn_THS-IT服务",
-          "trackName": "IT服务",
-          "positioning": "",
-          "selectionReason": "dynamic:rank=3/90,inflow=-29.56",
-          "turnoverRank": 3,
-          "mainNetInflow": -29.56,
-          "continuousInflowDays": 0,
-          "maAlignment": "否",
-          "rps60": 50.0,
-          "excessReturn20d": null,
-          "limitUpCount": null,
-          "ladderCompleteness": null,
-          "redStockRatio": "8%",
-          "coreCatalyst": "",
-          "earningsRealization": "",
-          "score": 30.6,
-          "coveragePct": 63.5,
-          "decision": "数据不足",
-          "decisionCode": "INSUFFICIENT",
-          "dimensionPass": {
-            "capital": false,
-            "trend": false,
-            "emotion": false,
-            "logic": null
-          },
-          "poolQualification": "QUALIFIED_TODAY",
-          "rankScope": "INDUSTRY_UNIVERSE",
-          "dataReadiness": "INSUFFICIENT",
-          "historyDays": 153
-        },
-        {
-          "date": "2026-12-23",
-          "trackId": "dyn_THS-元件",
-          "trackName": "元件",
-          "positioning": "",
-          "selectionReason": "dynamic:rank=4/90,inflow=-48.38",
-          "turnoverRank": 4,
-          "mainNetInflow": -48.38,
-          "continuousInflowDays": 0,
-          "maAlignment": "否",
-          "rps60": 87.5,
-          "excessReturn20d": null,
-          "limitUpCount": null,
-          "ladderCompleteness": null,
-          "redStockRatio": "0%",
-          "coreCatalyst": "",
-          "earningsRealization": "",
-          "score": 37.5,
-          "coveragePct": 63.5,
-          "decision": "数据不足",
-          "decisionCode": "INSUFFICIENT",
-          "dimensionPass": {
-            "capital": false,
-            "trend": false,
-            "emotion": false,
-            "logic": null
-          },
-          "poolQualification": "QUALIFIED_TODAY",
-          "rankScope": "INDUSTRY_UNIVERSE",
-          "dataReadiness": "INSUFFICIENT",
-          "historyDays": 153
-        },
-        {
-          "date": "2026-12-23",
+          "date": "2026-12-24",
           "trackId": "dyn_THS-汽车零部件",
           "trackName": "汽车零部件",
           "positioning": "",
-          "selectionReason": "dynamic:rank=5/90,inflow=-44.72",
-          "turnoverRank": 5,
-          "mainNetInflow": -44.72,
-          "continuousInflowDays": 0,
+          "selectionReason": "dynamic:rank=3/91,inflow=19.0",
+          "turnoverRank": 3,
+          "mainNetInflow": 19.0,
+          "continuousInflowDays": 1,
           "maAlignment": "否",
-          "rps60": 37.5,
+          "rps60": 33.3,
           "excessReturn20d": null,
-          "limitUpCount": null,
-          "ladderCompleteness": null,
-          "redStockRatio": "8%",
+          "limitUpCount": 11,
+          "ladderCompleteness": "3连板",
+          "redStockRatio": "88%",
           "coreCatalyst": "",
           "earningsRealization": "",
-          "score": 28.2,
-          "coveragePct": 63.5,
-          "decision": "数据不足",
-          "decisionCode": "INSUFFICIENT",
+          "score": 59.3,
+          "coveragePct": 82.4,
+          "decision": "短线支线",
+          "decisionCode": "SHORT_LINE",
+          "dimensionPass": {
+            "capital": false,
+            "trend": false,
+            "emotion": true,
+            "logic": null
+          },
+          "poolQualification": "QUALIFIED_TODAY",
+          "rankScope": "INDUSTRY_UNIVERSE",
+          "dataReadiness": "READY",
+          "historyDays": 155
+        },
+        {
+          "date": "2026-12-24",
+          "trackId": "dyn_THS-IT服务",
+          "trackName": "IT服务",
+          "positioning": "",
+          "selectionReason": "dynamic:rank=4/91,inflow=-2.58",
+          "turnoverRank": 4,
+          "mainNetInflow": -2.58,
+          "continuousInflowDays": 0,
+          "maAlignment": "否",
+          "rps60": 44.4,
+          "excessReturn20d": null,
+          "limitUpCount": 1,
+          "ladderCompleteness": "1连板",
+          "redStockRatio": "76%",
+          "coreCatalyst": "",
+          "earningsRealization": "",
+          "score": 47.1,
+          "coveragePct": 82.4,
+          "decision": "一日游脉冲/回避",
+          "decisionCode": "PULSE_AVOID",
           "dimensionPass": {
             "capital": false,
             "trend": false,
@@ -36181,62 +36158,94 @@
           },
           "poolQualification": "QUALIFIED_TODAY",
           "rankScope": "INDUSTRY_UNIVERSE",
-          "dataReadiness": "INSUFFICIENT",
-          "historyDays": 155
-        },
-        {
-          "date": "2026-12-23",
-          "trackId": "dyn_THS-通用设备",
-          "trackName": "通用设备",
-          "positioning": "",
-          "selectionReason": "dynamic:rank=6/90,inflow=-36.17",
-          "turnoverRank": 6,
-          "mainNetInflow": -36.17,
-          "continuousInflowDays": 0,
-          "maAlignment": "否",
-          "rps60": 75.0,
-          "excessReturn20d": null,
-          "limitUpCount": null,
-          "ladderCompleteness": null,
-          "redStockRatio": "9%",
-          "coreCatalyst": "",
-          "earningsRealization": "",
-          "score": 35.2,
-          "coveragePct": 63.5,
-          "decision": "数据不足",
-          "decisionCode": "INSUFFICIENT",
-          "dimensionPass": {
-            "capital": false,
-            "trend": false,
-            "emotion": false,
-            "logic": null
-          },
-          "poolQualification": "RETAINED_OBSERVATION",
-          "rankScope": "INDUSTRY_UNIVERSE",
-          "dataReadiness": "INSUFFICIENT",
+          "dataReadiness": "READY",
           "historyDays": 153
         },
         {
-          "date": "2026-12-23",
+          "date": "2026-12-24",
+          "trackId": "dyn_THS-通用设备",
+          "trackName": "通用设备",
+          "positioning": "",
+          "selectionReason": "dynamic:rank=5/91,inflow=30.02",
+          "turnoverRank": 5,
+          "mainNetInflow": 30.02,
+          "continuousInflowDays": 1,
+          "maAlignment": "否",
+          "rps60": 66.7,
+          "excessReturn20d": null,
+          "limitUpCount": 11,
+          "ladderCompleteness": "1连板",
+          "redStockRatio": "78%",
+          "coreCatalyst": "",
+          "earningsRealization": "",
+          "score": 64.1,
+          "coveragePct": 82.4,
+          "decision": "短线支线",
+          "decisionCode": "SHORT_LINE",
+          "dimensionPass": {
+            "capital": false,
+            "trend": false,
+            "emotion": false,
+            "logic": null
+          },
+          "poolQualification": "QUALIFIED_TODAY",
+          "rankScope": "INDUSTRY_UNIVERSE",
+          "dataReadiness": "READY",
+          "historyDays": 153
+        },
+        {
+          "date": "2026-12-24",
+          "trackId": "dyn_THS-元件",
+          "trackName": "元件",
+          "positioning": "",
+          "selectionReason": "dynamic:rank=6/91,inflow=-2.64",
+          "turnoverRank": 6,
+          "mainNetInflow": -2.64,
+          "continuousInflowDays": 0,
+          "maAlignment": "否",
+          "rps60": 77.8,
+          "excessReturn20d": null,
+          "limitUpCount": 0,
+          "ladderCompleteness": "无连板",
+          "redStockRatio": "85%",
+          "coreCatalyst": "",
+          "earningsRealization": "",
+          "score": 40.4,
+          "coveragePct": 82.4,
+          "decision": "一日游脉冲/回避",
+          "decisionCode": "PULSE_AVOID",
+          "dimensionPass": {
+            "capital": false,
+            "trend": false,
+            "emotion": false,
+            "logic": null
+          },
+          "poolQualification": "RETAINED_OBSERVATION",
+          "rankScope": "INDUSTRY_UNIVERSE",
+          "dataReadiness": "READY",
+          "historyDays": 153
+        },
+        {
+          "date": "2026-12-24",
           "trackId": "dyn_THS-软件开发",
           "trackName": "软件开发",
           "positioning": "",
-          "selectionReason": "dynamic:rank=7/90,inflow=-40.82",
+          "selectionReason": "dynamic:rank=7/91,inflow=15.2",
           "turnoverRank": 7,
-          "mainNetInflow": -40.82,
-          "continuousInflowDays": 0,
+          "mainNetInflow": 15.2,
+          "continuousInflowDays": 1,
           "maAlignment": "否",
           "rps60": 100.0,
           "excessReturn20d": null,
-          "limitUpCount": null,
-          "ladderCompleteness": null,
-          "redStockRatio": "4%",
+          "limitUpCount": 2,
+          "ladderCompleteness": "1连板",
+          "redStockRatio": "86%",
           "coreCatalyst": "",
           "earningsRealization": "",
-          "score": 52.8,
-          "coveragePct": 63.5,
-          "decision": "数据不足",
-          "decisionCode": "INSUFFICIENT",
+          "score": 74.3,
+          "coveragePct": 82.4,
+          "decision": "短线支线",
+          "decisionCode": "SHORT_LINE",
           "dimensionPass": {
             "capital": false,
             "trend": false,
@@ -36245,30 +36254,62 @@
           },
           "poolQualification": "RETAINED_OBSERVATION",
           "rankScope": "INDUSTRY_UNIVERSE",
-          "dataReadiness": "INSUFFICIENT",
+          "dataReadiness": "READY",
           "historyDays": 161
         },
         {
-          "date": "2026-12-23",
+          "date": "2026-12-24",
+          "trackId": "dividend_cnsoe",
+          "trackName": "高股息中特估",
+          "positioning": "高股息/央国企价值",
+          "selectionReason": "seed",
+          "turnoverRank": 8,
+          "mainNetInflow": -17.29,
+          "continuousInflowDays": 0,
+          "maAlignment": "否",
+          "rps60": 88.9,
+          "excessReturn20d": null,
+          "limitUpCount": 0,
+          "ladderCompleteness": "无连板",
+          "redStockRatio": null,
+          "coreCatalyst": "高股息防御属性、资金抱团避险，央国企市值管理政策催化",
+          "earningsRealization": "业绩稳定、分红率高，盈利兑现确定性强",
+          "score": 46.0,
+          "coveragePct": 62.4,
+          "decision": "数据不足",
+          "decisionCode": "INSUFFICIENT",
+          "dimensionPass": {
+            "capital": false,
+            "trend": false,
+            "emotion": false,
+            "logic": true
+          },
+          "poolQualification": "RETAINED_OBSERVATION",
+          "rankScope": "CONCEPT_INJECTED",
+          "dataReadiness": "INSUFFICIENT",
+          "historyDays": 211
+        },
+        {
+          "date": "2026-12-24",
           "trackId": "dyn_THS-电池",
           "trackName": "电池",
           "positioning": "",
-          "selectionReason": "dynamic:rank=10/90,inflow=-10.35",
-          "turnoverRank": 10,
-          "mainNetInflow": -10.35,
-          "continuousInflowDays": 0,
+          "selectionReason": "dynamic:rank=11/91,inflow=5.76",
+          "turnoverRank": 11,
+          "mainNetInflow": 5.76,
+          "continuousInflowDays": 1,
           "maAlignment": "否",
-          "rps60": 25.0,
+          "rps60": 22.2,
           "excessReturn20d": null,
-          "limitUpCount": null,
-          "ladderCompleteness": null,
-          "redStockRatio": "15%",
+          "limitUpCount": 0,
+          "ladderCompleteness": "无连板",
+          "redStockRatio": "67%",
           "coreCatalyst": "",
           "earningsRealization": "",
-          "score": 25.9,
-          "coveragePct": 63.5,
-          "decision": "数据不足",
-          "decisionCode": "INSUFFICIENT",
+          "score": 39.2,
+          "coveragePct": 82.4,
+          "decision": "一日游脉冲/回避",
+          "decisionCode": "PULSE_AVOID",
           "dimensionPass": {
             "capital": false,
             "trend": false,
@@ -36277,27 +36318,27 @@
           },
           "poolQualification": "RETAINED_OBSERVATION",
           "rankScope": "INDUSTRY_UNIVERSE",
-          "dataReadiness": "INSUFFICIENT",
+          "dataReadiness": "READY",
           "historyDays": 153
         }
       ],
       "warmingUpBoards": [],
-      "decision": "TRACKS_INSUFFICIENT",
-      "dataReadiness": "FAILED",
-      "reason": "TRACK_METRICS_INSUFFICIENT_COVERAGE"
+      "decision": "TRACKS_DEGRADED",
+      "dataReadiness": "DEGRADED",
+      "reason": "PARTIAL_TRACKS_DEGRADED; coverage 75.8 处于 [65.0, 80.0) 区间，保留可用评分并降置信；excessReturn20d 为诚实缺口（见 errors）；候选池=9（universe OK）"
     },
     "summary": {
       "status": "FINAL",
-      "dataDate": "2026-12-23",
+      "dataDate": "2026-12-24",
       "generator": "RULE_ENGINE_V1",
-      "indexAndTurnover": "上证指数收跌 -0.68%；沪深300表现强于创业板。",
-      "sentiment": "上涨 717 家、下跌 4814 家，非ST涨停 32 家，下跌家数占优。",
-      "fundFlow": "行业主力净流入居前：银行、保险、贵金属；行业主力净流出居前：通信设备、半导体、元件。",
-      "margin": "两融总余额 22070.30 亿元，较前一交易日减少 88.19 亿元。",
+      "indexAndTurnover": "上证指数收涨 +0.14%；创业板表现强于沪深300。",
+      "sentiment": "上涨 2943 家、下跌 2382 家，非ST涨停 62 家，上涨家数占优。",
+      "fundFlow": "行业主力净流入居前：自动化设备、通用设备、汽车零部件；行业主力净流出居前：通信设备、小家电、银行。",
+      "margin": "两融数据按 T+1 节奏回补，目前待披露；最近已披露（2026-12-23）总余额 22070.30 亿元。",
       "trackConclusion": "主赛道指标尚未形成足够数据覆盖，本项数据缺失，不作达标/规避判断。",
-      "marketEnvironment": "沪深两市成交额 13104 亿元，前一交易日 14356 亿元，较前一交易日减少 1252 亿元（-8.72%），缩量。",
+      "marketEnvironment": "沪深两市成交额 12000 亿元，前一交易日 13104 亿元，较前一交易日减少 1103 亿元（-8.42%），缩量。",
       "northbound": "北向旧式日度净流入不再按原口径连续展示；当前展示最近一期 HKEX 季度持仓（2026-09-30）。",
-      "riskWarning": "当前不可用：tracks。 本数据仅供参考，不构成投资建议，股市有风险，投资需谨慎。"
+      "riskWarning": "待披露：margin。 部分数据：tracks。 本数据仅供参考，不构成投资建议，股市有风险，投资需谨慎。"
     }
   },
   "validation": {
