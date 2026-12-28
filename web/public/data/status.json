@@ -1,16 +1,23 @@
 {
-  "lastWorkflow": "vps-t1_reconcile",
-  "lastRunAt": "2026-12-28T10:17:15+08:00",
+  "lastWorkflow": "close-snapshot",
+  "lastRunAt": "2026-12-28T18:26:08+08:00",
   "lastSuccessfulTradeDate": "2026-07-17",
-  "latestCapturedDate": "2026-12-25",
+  "latestCapturedDate": "2026-12-28",
   "latestCloseCompleteDate": "2026-08-20",
   "latestFinalDate": "2026-07-17",
-  "latestDate": "2026-12-25",
+  "latestDate": "2026-12-28",
   "health": "DEGRADED",
   "errors": [
     {
+      "module": "margin",
+      "status": "PENDING",
+      "errors": [
+        "Length mismatch: Expected axis has 0 elements, new values have 13 elements"
+      ]
+    },
+    {
       "module": "tracks",
-      "status": "UNAVAILABLE",
+      "status": "PARTIAL",
       "errors": [
         "HS300_SEED_UNAVAILABLE"
       ]
